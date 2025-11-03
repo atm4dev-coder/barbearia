@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Barbearia </title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Barbearia Estilo & Fino</title>
+
+  <style>
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+      font-family: 'Poppins', sans-serif;
+
+    }
+
+    body {
+
+      background: linear-gradient(135deg, #1f1c2c, #928dab);
+
+      color: #fff;
+
+      display: flex;
+
+      flex-direction: column;
+
+      align-items: center;
+
+      min-height: 100vh;
+
+      padding: 20px;
+
+    }
+
+    header {
+
+      text-align: center;
+
+      margin-bottom: 30px;
+
+    }
+
+    header h1 {
+
+      font-size: 2.5em;
+
+      color: #ffcc00;
+
+      margin-bottom: 10px;
+
+    }
+
+    header p {
+
+      font-size: 1.1em;
+
+      color: #ddd;
+
+    }
+
+    form {
+
+      background: rgba(255, 255, 255, 0.1);
+
+      padding: 25px;
+
+      border-radius: 15px;
+
+      width: 100%;
+
+      max-width: 400px;
+
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+
+    }
+
+    label {
+
+      display: block;
+
+      margin-top: 15px;
+
+      font-weight: bold;
+
+      color: #ffcc00;
+
+    }
+
+    input, select {
+
+      width: 100%;
+
+      padding: 10px;
+
+      border: none;
+
+      border-radius: 8px;
+
+      margin-top: 5px;
+
+      font-size: 1em;
+
+    }
+
+    button {
+
+      margin-top: 20px;
+
+      width: 100%;
+
+      padding: 12px;
+
+      background: #ffcc00;
+
+      color: #1f1c2c;
+
+      border: none;
+
+      border-radius: 8px;
+
+      font-size: 1.1em;
+
+      font-weight: bold;
+
+      cursor: pointer;
+
+      transition: 0.3s;
+
+    }
+
+    button:hover {
+
+      background: #e6b800;
+
+      transform: scale(1.05);
+
+    }
+
+    footer {
+
+      margin-top: 30px;
+
+      text-align: center;
+
+      color: #ccc;
+
+      font-size: 0.9em;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>Barbearia Estilo & Fino</h1>
+
+    <p>Seu visual em boas mãos 💈</p>
+
+  </header>
+
+  <form id="agendamentoForm">
+
+    <label for="nome">Nome</label>
+
+    <input type="text" id="nome" placeholder="Seu nome" required>
+
+    <label for="data">Data</label>
+
+    <input type="date" id="data" required>
+
+    <label for="hora">Hora</label>
+
+    <input type="time" id="hora" required>
+
+    <label for="servico">Serviço</label>
+
+    <select id="servico" required>
+
+      <option value="">Selecione...</option>
+
+      <option value="Corte de cabelo">Corte de cabelo</option>
+
+      <option value="Barba">Barba</option>
+
+      <option value="Corte e Barba">Corte e Barba</option>
+
+      <option value="Sobrancelha">Sobrancelha</option>
+
+    </select>
+
+    <button type="submit">Agendar via WhatsApp</button>
+
+  </form>
+
+  <footer>
+
+    <p>© 2025 Barbearia Estilo & Fino — Desenvolvido com 💻 por Luis</p>
+
+  </footer>
+
+  <script>
+
+    document.getElementById('agendamentoForm').addEventListener('submit', function(event) {
+
+      event.preventDefault();
+
+      const nome = document.getElementById('nome').value;
+
+      const data = document.getElementById('data').value;
+
+      const hora = document.getElementById('hora').value;
+
+      const servico = document.getElementById('servico').value;
+
+      const mensagem = `👋 Olá, meu nome é ${nome}. Quero agendar um horário para ${servico} no dia ${data} às ${hora}.`;
+
+      const numero = "5581986097163"; // Número do WhatsApp com DDI + DDD
+
+      const url = `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
+
+      window.open(url, '_blank');
+
+    });
+
+  </script>
+
+</body>
+
+</html>
+    
+  </body>
+  
+</html>
